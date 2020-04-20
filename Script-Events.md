@@ -53,6 +53,7 @@ NOTE: Please refer to the NWNX documentation on using these events. The informat
 
 | NWNX Event | Script | Description | Notes |
 | --- | --- | --- | --- |
+| NWNX Chat Event | on_nwnx_chat | Fires when players send chat messages. This is the preferred event for anything chat-related. | More info here: https://github.com/nwnxee/unified/blob/master/Plugins/Chat/NWScript/nwnx_chat.nss |
 | NWNX_ON_ADD_ASSOCIATE_BEFORE | asso_add_bef | |
 | NWNX_ON_ADD_ASSOCIATE_AFTER | asso_add_aft | |
 | NWNX_ON_REMOVE_ASSOCIATE_BEFORE | asso_rem_bef | |
