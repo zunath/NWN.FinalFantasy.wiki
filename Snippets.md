@@ -5,11 +5,18 @@ Todo: A brief explanation of what snippets are, how they're used in conversation
 
 ## Snippet Condition List
 
-| Command | Arguments | Description |
-| --- | --- | --- |
-| condition-has-quest | QuestId | Displays the node if player has a quest. |
+These commands will show or a hide a node based on the outcome of the snippet. For example, if you use condition-has-quest and the player does NOT have that quest, the node will be hidden.
+
+| Command | Arguments | Description | Example |
+| --- | --- | --- | --- |
+| condition-has-quest | QuestId | Displays the node if player has a quest. | {{condition-has-quest myQuestId}} |
 
 
-| Command | Arguments | Description |
-| --- | --- | --- |
-| action-accept-quest | QuestId | Accepts the specified quest for a player. |
+
+## Snippet Action List
+
+These commands will be run when a player clicks on a conversation node. For example, if you use action-accept-quest, the player will receive the specified quest.
+
+| Command | Arguments | Description | Example |
+| --- | --- | --- | --- |
+| action-accept-quest | QuestId | Accepts the specified quest for a player. | {{action-accept-quest myQuestId}} |
