@@ -21,4 +21,4 @@ These commands will be run when a player clicks on a conversation node. For exam
 | --- | --- | --- | --- |
 | action-accept-quest | QuestId | Accepts the specified quest for a player. | {{action-accept-quest myQuestId}} |
 | action-advance-quest | QuestId | Advances the specified quest to the next state for a player. | {{action-advance-quest myQuestId}} |
-| action-request-quest-items | QuestId | Forces player to open a container in which they can place required quest items. | {{action-request-quest-items myQuestId |
+| action-request-quest-items | QuestId | Forces player to open a container in which they can place required quest items. | {{action-request-quest-items myQuestId}} |
