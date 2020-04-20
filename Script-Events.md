@@ -25,4 +25,33 @@ Todo: A brief explanation of how to hook up events and create a script method.
 | mod_unacquire | Runs when a player loses an item. | |
 | mod_user_def | Module's user defined event. | We don't have a use for this. Recommended to avoid using this one. |
 
+## Interval Events
 
+| Script | Description | Notes |
+| --- | --- | --- |
+| interval_pc_6s | Runs on an individual player every six seconds. | OBJECT_SELF is the player in this event. Code absolutely needs to be performant on this event. Avoid using it unless you absolutely need it. |
+| interval_pc_1s | Runs on an individual player every second. | OBJECT_SELF is the player in this event. Code absolutely needs to be performant on this event. Avoid using it unless you absolutely need it. |
+
+## Area Events
+
+| Script | Description | Notes |
+| --- | --- | --- |
+| area_enter | Runs when a creature enters an area. | Be sure to filter area-specific scripts down to the resref of the area. |
+| area_exit | Runs when a creature exits an area. | Be sure to filter area-specific scripts down to the resref of the area. |
+| area_heartbeat | Runs every six seconds. | Be sure to filter area-specific scripts down to the resref of the area. Avoid using this unless it's absolutely necessary. |
+| area_user_def | Area user defined events. | We don't have a use for this. Recommend avoiding using this one. |
+
+## Server Events
+
+| Script | Description | Notes |
+| --- | --- | --- |
+| app_shutdown | Runs when the application shuts down. | Can be useful to ensure any async threads finish or if any final cleanup needs to be done. |
+
+## NWNX Events
+
+NOTE: Please refer to the NWNX documentation on using these events. The information there will be more accurate and up to date. https://github.com/nwnxee/unified/blob/master/Plugins/Events/NWScript/nwnx_events.nss
+
+| Script (Before) | Script (After) | Description | Notes |
+| --- | --- | --- | --- |
+| asso_add_bef | asso_add_aft | |
+| asso_rem_bef | asso_rem_aft | |
