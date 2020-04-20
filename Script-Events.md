@@ -12,7 +12,7 @@ Todo: A brief explanation of how to hook up events and create a script method.
 | mod_enter | Runs when a player enters the server. | |
 | mod_exit | Runs when a player exits the server. | |
 | mod_abort_cs | Runs when a player aborts a cutscene. | |
-| mod_heartbeat | Runs once every six seconds. | |
+| mod_heartbeat | Runs once every six seconds. | If you are iterating over players, don't use this event. Instead, hook the interval_pc_6s event because it will be more performant. |
 | mod_load | Runs when the module loads. | Very useful for caching and other one-time actions. |
 | mod_chat | Runs when a player sends a chat message. | Recommended to use the NWNX chat event instead of this one. |
 | mod_dying | Runs when a player is dying. | |
