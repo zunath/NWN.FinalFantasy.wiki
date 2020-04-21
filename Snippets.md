@@ -11,7 +11,7 @@ These commands will show or a hide a node based on the outcome of the snippet. F
 | --- | --- | --- | --- |
 | condition-has-quest | QuestId | Displays the node if player has a quest. | {{condition-has-quest myQuestId}} |
 | condition-on-quest-state | QuestId, StateNumber | Displays the node if player is on any of the specified state numbers. At least one one state number must be specified. | {{condition-on-quest-state myQuestId 1 3 4 5}}
-
+| condition-completed-quest | QuestId | Displays the node if player has completed a quest. | {{condition-completed-quest myQuestId}} |
 
 
 ## Snippet Action List
