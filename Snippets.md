@@ -1,7 +1,16 @@
 # Snippets Overview
 
-Todo: A brief explanation of what snippets are, how they're used in conversations, and what scripts are necessary.
+Snippets are pieces of logic which are executed based on a conversation's script parameters. There are two different types of scripts: 'appears' and 'action' which go on a conversation node's 'Text Appears When' and 'Actions Taken' script events respectively. These scripts MUST be set, otherwise snippets will not function correctly.
 
+Once the scripts are set, you can add as many snippets as you like as parameter values. The name of the parameter must match the snippet name and the value must match the expected arguments. Refer to the tables below for what to put into these.
+
+Here is an example of a configured snippet on the 'Appears When' event.
+
+![Appears When example](https://i.imgur.com/JvLQEj5.png)
+
+Here is an example of a configured snippet on the 'Actions Taken' event.
+
+![Actions Taken example](https://i.imgur.com/qCHBZkX.png)
 
 ## Snippet Condition List
 
