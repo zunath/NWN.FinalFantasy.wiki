@@ -41,11 +41,29 @@ Todo: A brief explanation of how to hook up events and create a script method.
 | area_heartbeat | Runs every six seconds. | Be sure to filter area-specific scripts down to the resref of the area. Avoid using this unless it's absolutely necessary. |
 | area_user_def | Area user defined events. | We don't have a use for this. Recommend avoiding using this one. |
 
+## Creature Events
+| Script | Description | Notes |
+| --- | --- | --- |
+| app_shutdown | Runs when the application shuts down. | Can be useful to ensure any async threads finish or if any final cleanup needs to be done. 
+
 ## Server Events
 
 | Script | Description | Notes |
 | --- | --- | --- |
-| app_shutdown | Runs when the application shuts down. | Can be useful to ensure any async threads finish or if any final cleanup needs to be done. |
+| crea_heartbeat | Runs when a creature's OnHeartbeat event fires. | |
+| crea_perception | Runs when a creature's OnPerception event fires. | |
+| crea_roundend | Runs when a creature's OnCombatRound event fires. | |
+| crea_convo | Runs when a creature's OnConversation event fires. | |
+| crea_attacked | Runs when a creature's OnAttacked event fires. | |
+| crea_damaged | Runs when a creature's OnDamaged event fires. | |
+| crea_death | Runs when a creature's OnDeath event fires. | |
+| crea_disturb | Runs when a creature's OnDisturbed event fires. | |
+| crea_spawn | Runs when a creature's OnSpawn event fires. | |
+| crea_rested | Runs when a creature's OnRested event fires. | |
+| crea_spellcastat | Runs when a creature's OnSpellCastAt event fires. | Generally not used since we have a custom spell system. |
+| crea_userdef | Runs when a creature's OnUserDefined event fires. | |
+| crea_blocked | Runs when a creature's OnBlocked event fires. | |
+
 
 ## NWNX Events
 
