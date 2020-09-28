@@ -44,12 +44,6 @@ Todo: A brief explanation of how to hook up events and create a script method.
 ## Creature Events
 | Script | Description | Notes |
 | --- | --- | --- |
-| app_shutdown | Runs when the application shuts down. | Can be useful to ensure any async threads finish or if any final cleanup needs to be done. 
-
-## Server Events
-
-| Script | Description | Notes |
-| --- | --- | --- |
 | crea_heartbeat | Runs when a creature's OnHeartbeat event fires. | |
 | crea_perception | Runs when a creature's OnPerception event fires. | |
 | crea_roundend | Runs when a creature's OnCombatRound event fires. | |
@@ -64,6 +58,10 @@ Todo: A brief explanation of how to hook up events and create a script method.
 | crea_userdef | Runs when a creature's OnUserDefined event fires. | |
 | crea_blocked | Runs when a creature's OnBlocked event fires. | |
 
+## Server Events
+| Script | Description | Notes |
+| --- | --- | --- |
+| app_shutdown | Runs when the application shuts down. | Can be useful to ensure any async threads finish or if any final cleanup needs to be done. 
 
 ## NWNX Events
 
