@@ -32,3 +32,4 @@ These commands will be run when a player clicks on a conversation node. For exam
 | action-accept-quest | QuestId | Accepts the specified quest for a player. | myQuestId |
 | action-advance-quest | QuestId | Advances the specified quest to the next state for a player. | myQuestId |
 | action-request-quest-items | QuestId | Forces player to open a container in which they can place required quest items. | myQuestId |
+| action-card-game | DeckLevels | Starts the Triple Triad dialog. Arguments must be numbers between 1 and 10. At least one number must be defined. | 1 5 10 8 |
